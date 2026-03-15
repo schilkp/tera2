@@ -368,6 +368,8 @@ impl Tera {
         self.register_filter("title", crate::filters::title);
         self.register_filter("truncate", crate::filters::truncate);
         self.register_filter("indent", crate::filters::indent);
+        self.register_filter("dedent", crate::filters::dedent);
+        self.register_filter("strip_indent", crate::filters::strip_indent);
         self.register_filter("str", crate::filters::as_str);
         self.register_filter("int", crate::filters::int);
         self.register_filter("float", crate::filters::float);
